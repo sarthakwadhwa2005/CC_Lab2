@@ -10,10 +10,7 @@ def checkout_logic():
     # 1 / 0
 
     total = 0
-    for e in events:
-        fee = e[0]  
-        while fee > 0:
-            total += 1
-            fee -= 1
-
+    for e in events:   
+        total += e[0]
+            
     return total
